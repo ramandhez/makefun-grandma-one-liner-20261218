@@ -1,1 +1,1 @@
-# makefun-grandma-one-liner-20261218
+# makefun-grandma-one-liner-20261218 ![badge](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e.svg) ![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/ramandhez/makefun-grandma-one-liner-20261218/rank.svg) ![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/ramandhez/makefun-grandma-one-liner-20261218/reward.svg) Owner wallet: FGDW5U2jwix1j3ZJ6vL8hnRvxXJvDfS29i3ydLxJeNZK
