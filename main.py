@@ -1,1 +1,1 @@
-print("Sweetie, I told the Wi-Fi all my secrets; now it knows everything and still won't call your sister.")
+print("Nenek: 'Dulu kami ngobrol tanpa Wi-Fi. Kini kalian sibuk HP, nenek curhat ke kulkas—dingin tapi setia!'")
